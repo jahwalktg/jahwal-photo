@@ -14,7 +14,7 @@ const IC = {
 const svgOf = k => { const s = SD.$('span', { ariaHidden: 'true' }); s.innerHTML = `<svg viewBox="0 0 52 52" fill="none" stroke="#1d2b2d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`; return s; };
 const G = { 1: '배경을 빼고 새로 쓰기', 2: '찍은 사진 고치기', 3: '알리고 보여 주기' };
 const J = 'https://jahwalktg.github.io/';
-const LINKS = [['얼굴 가리기', J + 'jahwal-tools/face-mask/'], ['개인정보 가리기', J + 'jahwal-tools/mask-privacy/'], ['소식지·카드뉴스', J + 'jahwal-tools/newsletter/'], ['인사장 만들기', J + 'jahwal-tools/greeting/'], ['수료증 인쇄', J + 'jahwal-tools/cert-print/'], ['견적서 계산기', J + 'jahwal-tools/quote-calculator/'], ['즉석 모션그래픽', J + 'jahwal-motion/'], ['사진 앨범 PPT', J + 'jahwal-office/']];
+const LINKS = [['폰 사진 바로 받기', J + 'phonephotopc/'], ['얼굴 가리기', J + 'jahwal-tools/face-mask/'], ['개인정보 가리기', J + 'jahwal-tools/mask-privacy/'], ['소식지·카드뉴스', J + 'jahwal-tools/newsletter/'], ['인사장 만들기', J + 'jahwal-tools/greeting/'], ['수료증 인쇄', J + 'jahwal-tools/cert-print/'], ['견적서 계산기', J + 'jahwal-tools/quote-calculator/'], ['즉석 모션그래픽', J + 'jahwal-motion/'], ['사진 앨범 PPT', J + 'jahwal-office/']];
 function go() {
   const id = decodeURIComponent(location.hash.slice(1)), t = SD.tools.find(q => q.id === id), app = document.getElementById('app'); app.replaceChildren(); SD.cur = null; scrollTo(0, 0);
   if (t) {
